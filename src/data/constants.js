@@ -66,7 +66,7 @@ export const PROJECTS = [
     },
   },
   {
-    title: "Coffee Shop",
+    title: "Roastery",
     tech:  "Next.js - React - TypeScript - TailwindCSS",
     desc:  "An e-commerce shop powered by the CMS Dashboard. Built with Next.js and TypeScript, featuring a clean storefront UI with full product browsing and checkout flow.",
     image:  coffeeImg,
