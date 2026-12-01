@@ -34,7 +34,7 @@ export function Hero() {
 
         <HeroWipe delay={0.45}>
           <p className="hero-about">
-           5+ years of experience crafting user-centered digital experiences. I focus on building scalable products and collaborating with teams that value creativity, quality, and meaningful impact.
+           7+ years of experience crafting user-centered digital experiences. I focus on building scalable products and collaborating with teams that value creativity, quality, and meaningful impact.
           </p>
         </HeroWipe>
 
